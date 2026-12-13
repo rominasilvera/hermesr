@@ -1,0 +1,32 @@
+Package: hermesr
+Title: Search and Download Banco de España Statistics
+Version: 0.0.0.9000
+Authors@R:
+    person("Romina", "Silvera", email = "romiandreasilvera@gmail.com",
+           role = c("aut", "cre"))
+Description: A client for the Banco de España statistics API, which serves
+    the data behind the 'HERMES' exploration tool
+    <https://www.bde.es/webbe/es/estadisticas/recursos/api-estadisticas-bde.html>.
+    Search the official series catalogues, then retrieve series metadata,
+    latest values and full histories as tidy data frames. Requests are
+    batched to respect the API's URL length limit, and daily series are
+    downloaded year by year so that complete histories can be retrieved.
+License: MIT + file LICENSE
+URL: https://github.com/rominasilvera/hermesr
+BugReports: https://github.com/rominasilvera/hermesr/issues
+Depends:
+    R (>= 4.1.0)
+Imports:
+    cli,
+    httr2 (>= 1.0.0),
+    tibble,
+    tools,
+    utils
+Suggests:
+    testthat (>= 3.0.0),
+    withr
+Config/testthat/edition: 3
+Encoding: UTF-8
+Language: en-GB
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.0
