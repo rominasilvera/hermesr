@@ -49,7 +49,12 @@ po/*~
 # RStudio Connect folder
 rsconnect/
 
-# compiled code 
+# compiled code
 src/*.o
 src/*.so
 src/*.dll
+
+# RStudio
+.Rproj.user/
+
+.vscode/
